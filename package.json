@@ -1,0 +1,8 @@
+{
+  "name": "verso-portfolio",
+  "version": "1.0.0",
+  "description": "Verso — independent design studio portfolio (HTML, CSS, JS, GSAP)",
+  "scripts": { "start": "npx --yes serve . -l 3000" },
+  "dependencies": { "gsap": "^3.12.5" },
+  "license": "MIT"
+}
